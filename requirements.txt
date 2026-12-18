@@ -49,7 +49,7 @@ simplejson==3.17.0
 sitemap==20191121
 six==1.14.0
 soupsieve==2.0
-sqlparse==0.3.0
+sqlparse==0.6.0
 uritemplate==3.0.1
 urllib3==2.8.0
 webcolors==1.3
